@@ -1,0 +1,5 @@
+id,prenom,nom,age,actif
+1,Alice,Cooper,42,false
+2,Bob,Dylan,65,false
+3,Charles,Trenet,82,true
+4,Diane,Tell,25,true
